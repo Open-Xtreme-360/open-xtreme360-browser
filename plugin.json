@@ -1,0 +1,13 @@
+{
+	"id": "browser",
+	"version": "@VERSION@",
+	"launcher": "0.0.3",
+	"author": "Xtreme360",
+	"license": "GPL-3.0",
+	"name": { "en": "Browser", "pt-BR": "Navegador" },
+	"note": {
+		"en": "For simple pages: reading, news and searches. No JavaScript or video.",
+		"pt-BR": "Para páginas simples: leitura, notícias e pesquisas. Sem JavaScript nem vídeo."
+	},
+	"program": "browser.xex"
+}

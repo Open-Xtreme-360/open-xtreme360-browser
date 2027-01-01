@@ -1,0 +1,16 @@
+[submodule "third_party/xsdk"]
+	path = third_party/xsdk
+	url = https://github.com/xenosworks/xsdk.git
+	ignore = dirty
+[submodule "third_party/imgui-xenon"]
+	path = third_party/imgui-xenon
+	url = https://github.com/xenosworks/imgui-xenon.git
+[submodule "third_party/curl-xenon"]
+	path = third_party/curl-xenon
+	url = https://github.com/xenosworks/curl-xenon.git
+[submodule "third_party/mbedtls-xenon"]
+	path = third_party/mbedtls-xenon
+	url = https://github.com/xenosworks/mbedtls-xenon.git
+[submodule "third_party/litehtml"]
+	path = third_party/litehtml
+	url = https://github.com/litehtml/litehtml.git
