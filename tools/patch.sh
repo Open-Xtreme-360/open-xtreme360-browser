@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Applies our changes to what's in third_party/, each once. A patch's name starts with its folder's.
 set -euo pipefail
 cd "$(dirname "$0")/.."
