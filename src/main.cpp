@@ -81,10 +81,13 @@ public:
 		if (!view.visit)
 			return nullptr;
 		if (!opening_) {
-			if (next_ == addresses_.size()) {
+			// "leave" ends it there, and "wait" 4 seconds later, as someone who opened nothing would.
+			if (next_ == addresses_.size() || addresses_[next_] == "leave" || (addresses_[next_] == "wait" && frames_ > 60 * 4)) {
 				pad.held = BUTTON_LEAVE;
 				return nullptr;
 			}
+			if (addresses_[next_] == "wait")
+				return nullptr;
 			visit_ = view.visit;
 			browser.go(browser::address_for(addresses_[next_++]));
 			opening_ = true;
@@ -214,6 +217,7 @@ int main()
 	xsdk_gpu_set_depth_clear(1.0f, 0);
 	if (ImGui_ImplXsdk_Init())
 		browse(request);
+	xsdk_log_write("browser: closed");
 	(void)xsdk_launch(request.back.c_str(), "", 0);
 	return 1;
 }

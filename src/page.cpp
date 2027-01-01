@@ -123,13 +123,14 @@ Page::Page(const Fonts &fonts, Host host, float width, float height)
 
 Page::~Page()
 {
-	images_.reset();
 	{
 		const std::lock_guard lock(mutex_);
 		ending_ = stop_ = true;
 	}
 	wake_.notify_one();
 	pthread_join(thread_, nullptr);
+	// Only now, as the page's thread asks it for pictures until the end.
+	images_.reset();
 }
 
 // From the screen's thread

@@ -1,0 +1,13 @@
+diff --git a/src/html_tag.cpp b/src/html_tag.cpp
+index 24b701e7..a375d56a 100644
+--- a/src/html_tag.cpp
++++ b/src/html_tag.cpp
+@@ -352,7 +352,7 @@ namespace litehtml
+                 apply_selection_selector(selectors[index]);
+             }
+ 
+-            thread_local selector_lookup::index_vector candidates;
++            selector_lookup::index_vector candidates;
+             lookup.candidates(m_tag, m_id, m_classes, m_attrs, candidates);
+             for(const std::uint32_t index : candidates)
+             {
