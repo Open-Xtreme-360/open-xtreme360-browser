@@ -145,7 +145,7 @@ void browse(const browser::Request &request)
 	if (!NT_SUCCESS(xsdk_present_open(XSDK_DISPLAY_1080P, 2, 1, &width, &height)))
 		return;
 	const HANDLE system_events = XamNotifyCreateListener(1, 0);
-	browser::Browser browser({ request.language, request.accent, "game:/favorites.txt" }, { browser::assets::regular(), browser::assets::bold() },
+	browser::Browser browser({ request.language, request.accent, "game:/user-favorites.txt" }, { browser::assets::regular(), browser::assets::bold() },
 		[] { return browser::open_web(browser::assets::authorities()); }, [] { (void)xsdk_thread_move(PAGE_THREAD); },
 		[] { (void)xsdk_thread_move(IMAGE_THREAD); });
 #ifdef BROWSER_DEV
