@@ -1,6 +1,6 @@
 # Xtreme360 Browser
 
-A plug-in that opens simple web pages in [Xtreme360](https://github.com/msntsroot/xtreme360), in Full HD.
+A plug-in that opens simple web pages in [Xtreme360](https://github.com/Open-Xtreme-360/open-xtreme360), in Full HD.
 
 *Um plug-in que abre páginas simples no Xtreme360, em Full HD.*
 
@@ -26,8 +26,8 @@ Cookies are forgotten when it closes, and nothing is sent to us.
 On Linux, with Git and Podman:
 
 ```bash
-git clone --recurse-submodules https://github.com/msntsroot/xtreme360-browser.git
-cd xtreme360-browser
+git clone --recurse-submodules https://github.com/Open-Xtreme-360/open-xtreme360-browser.git
+cd open-xtreme360-browser
 tools/test.sh       # tests, on the PC
 tools/package.sh    # the plug-in, in dist/
 ```

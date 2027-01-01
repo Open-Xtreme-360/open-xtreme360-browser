@@ -9,5 +9,17 @@
 		"en": "For simple pages: reading, news and searches. No JavaScript or video.",
 		"pt-BR": "Para páginas simples: leitura, notícias e pesquisas. Sem JavaScript nem vídeo."
 	},
+	"help": {
+		"en": [
+			"Turn it on and choose Open.",
+			"Write an address or a search.",
+			"Secure sites need the console's date to be right."
+		],
+		"pt-BR": [
+			"Ligue e escolha Abrir.",
+			"Escreva um endereço ou uma pesquisa.",
+			"Sites seguros precisam da data certa no console."
+		]
+	},
 	"program": "browser.xex"
 }
