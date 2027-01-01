@@ -42,3 +42,5 @@ tools/package.sh    # the plug-in, in dist/
 | `main` | The console |
 
 GPL-3.0 or later ([what it's made of](THIRD_PARTY_NOTICES.md)).
+
+Not affiliated with Microsoft; Xbox is its trademark. / Sem vínculo com a Microsoft; Xbox é marca dela.
