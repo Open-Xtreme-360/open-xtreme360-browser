@@ -7,7 +7,7 @@ VERSION=$(sed -n 's/^project(xtreme360-browser VERSION \([0-9.]*\) .*/\1/p' CMak
 DEV="${DEV:-OFF}" tools/build.sh
 rm -rf dist
 mkdir dist
-cp build-xbox/browser.xex dist/
+cp build-xbox/browser.xex assets/{cover,background}.png dist/
 {
 	cat THIRD_PARTY_NOTICES.md
 	for license in "Xtreme360 Browser:LICENSE" "litehtml:third_party/litehtml/LICENSE" "Gumbo:third_party/litehtml/src/gumbo/LICENSE" \
