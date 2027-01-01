@@ -14,3 +14,4 @@
 [submodule "third_party/litehtml"]
 	path = third_party/litehtml
 	url = https://github.com/litehtml/litehtml.git
+	ignore = dirty
